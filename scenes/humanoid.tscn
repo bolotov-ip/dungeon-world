@@ -1,0 +1,789 @@
+[gd_scene load_steps=12 format=3 uid="uid://deannm1mkyjmm"]
+
+[ext_resource type="Texture2D" uid="uid://4vswykoduybx" path="res://res/Player/FullBody.png" id="1_bngdi"]
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_bngdi"]
+target_nodepath = NodePath("../TargetFoot_L")
+tip_nodepath = NodePath("Foundation/FootHight_L/FootMiddle_L/FootBottom_L")
+ccdik_data_chain_length = 2
+joint_data/0/bone_index = 13
+joint_data/0/bone2d_node = NodePath("Foundation/FootHight_L/FootMiddle_L")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = -266.896
+joint_data/0/constraint_angle_max = -15.791998
+joint_data/0/constraint_angle_invert = true
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = false
+joint_data/1/bone_index = 12
+joint_data/1/bone2d_node = NodePath("Foundation/FootHight_L")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -127.203964
+joint_data/1/constraint_angle_max = 63.23098
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = false
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_7dar5"]
+target_nodepath = NodePath("../TargetFoot_R")
+tip_nodepath = NodePath("Foundation/FootHight_R/FootMiddle_R/FootBottom_R")
+ccdik_data_chain_length = 2
+joint_data/0/bone_index = 16
+joint_data/0/bone2d_node = NodePath("Foundation/FootHight_R/FootMiddle_R")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = 127.241
+joint_data/0/constraint_angle_max = 360.0
+joint_data/0/constraint_angle_invert = true
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = false
+joint_data/1/bone_index = 15
+joint_data/1/bone2d_node = NodePath("Foundation/FootHight_R")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -102.41398
+joint_data/1/constraint_angle_max = 60.64798
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = false
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_vkd1g"]
+target_nodepath = NodePath("../TargetArm_L")
+tip_nodepath = NodePath("Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L/ArmBottom_L")
+ccdik_data_chain_length = 2
+joint_data/0/bone_index = 5
+joint_data/0/bone2d_node = NodePath("Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L")
+joint_data/0/rotate_from_joint = false
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = -104.432976
+joint_data/0/constraint_angle_max = -342.2389
+joint_data/0/constraint_angle_invert = true
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = false
+joint_data/1/bone_index = 4
+joint_data/1/bone2d_node = NodePath("Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -346.98798
+joint_data/1/constraint_angle_max = 118.715965
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = false
+
+[sub_resource type="SkeletonModification2DCCDIK" id="SkeletonModification2DCCDIK_1ee2n"]
+target_nodepath = NodePath("../TargetArm_R")
+tip_nodepath = NodePath("Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R/ArmBottom_R")
+ccdik_data_chain_length = 2
+joint_data/0/bone_index = 9
+joint_data/0/bone2d_node = NodePath("Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R")
+joint_data/0/rotate_from_joint = true
+joint_data/0/enable_constraint = true
+joint_data/0/constraint_angle_min = -139.65598
+joint_data/0/constraint_angle_max = -351.39984
+joint_data/0/constraint_angle_invert = true
+joint_data/0/constraint_in_localspace = true
+joint_data/0/editor_draw_gizmo = false
+joint_data/1/bone_index = 8
+joint_data/1/bone2d_node = NodePath("Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R")
+joint_data/1/rotate_from_joint = false
+joint_data/1/enable_constraint = true
+joint_data/1/constraint_angle_min = -185.422
+joint_data/1/constraint_angle_max = -301.035
+joint_data/1/constraint_angle_invert = true
+joint_data/1/constraint_in_localspace = true
+joint_data/1/editor_draw_gizmo = false
+
+[sub_resource type="SkeletonModificationStack2D" id="SkeletonModificationStack2D_mg15w"]
+enabled = true
+modification_count = 4
+modifications/0 = SubResource("SkeletonModification2DCCDIK_bngdi")
+modifications/1 = SubResource("SkeletonModification2DCCDIK_7dar5")
+modifications/2 = SubResource("SkeletonModification2DCCDIK_vkd1g")
+modifications/3 = SubResource("SkeletonModification2DCCDIK_1ee2n")
+
+[sub_resource type="Animation" id="Animation_bngdi"]
+resource_name = "HumanoidWalkAnimation"
+length = 1.3
+loop_mode = 1
+step = 0.15
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TargetFoot_R:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0, 0, 0, 0, 0, 0, 2, 0),
+"points": PackedFloat32Array(246.77306, 0, 0, 0.023809526, -11.073149, 180.33417, -0.016666668, 5.8002195, 0, 0, 100.18566, -0.016666668, 13.358085, 0, 0, 13.7096405, -0.01666667, 14.412671, 0, 0, 26.364668, -0.016666666, -2.1091712, 0, 0, -20.037096, -0.016666666, 7.7336273, 0, 0, 47.456375, -0.016666671, -11.248912, 0, 0, 114.94985, -0.016666662, -11.248914, 0, 0, 189.82542, -0.023809534, -12.479263, 0, 0, 246.77306, 0, 0, 0.023809526, -11.073149),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TargetFoot_R:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0, 0, 0, 0, 0, 0, 2, 0),
+"points": PackedFloat32Array(519.91064, 0, 0, 0.023809526, -0.35152182, 517.8015, -0.016666668, 2.8122256, 0, 0, 493.54605, -0.016666668, 4.0425773, 0, 0, 496.7098, -0.01666667, -0.52729297, 0, 0, 407.07004, -0.016666666, 14.939961, 0, 0, 341.68573, -0.016666666, 10.897385, 0, 0, 349.06784, -0.016666671, -1.2303518, 0, 0, 336.4128, -0.016666662, 2.1091716, 0, 0, 413.39755, -0.023809534, -12.830791, 0, 0, 519.91064, 0, 0, 0.023809526, -0.35152182),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("TargetFoot_R:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0, 0, 0, 0, 0, 0, 2, 0),
+"points": PackedFloat32Array(0, 0, 0, 0.023809526, 0, 0, -0.016666668, 0, 0, 0, 0, -0.016666668, 0, 0, 0, 0, -0.01666667, 0, 0, 0, 0, -0.016666666, 0, 0, 0, 0, -0.016666666, 0, 0, 0, 0, -0.016666671, 0, 0, 0, 0, -0.016666662, 0, 0, 0, 0, -0.023809534, 0, 0, 0, 0, 0, 0, 0.023809526, 0),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("TargetFoot_L:position:x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0, 0, 0, 2, 0, 0, 0),
+"points": PackedFloat32Array(28.473814, 0, 0, 0.023809526, -9.315506, -27.419222, -0.016666668, 4.745635, 0, 0, 31.637571, -0.016666668, -9.842799, 0, 0, 126.55034, -0.01666667, -15.818795, 0, 0, 230.95425, -0.016666666, -17.400652, 0, 0, 163.46075, -0.023809522, 12.303496, 0.023809534, -12.303502, 83.31227, -0.016666671, 18.10372, 0, 0, 34.801334, -0.016666662, 8.085156, 0, 0, 28.473814, 0, 0, 0.023809526, -9.315506),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.2857144)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("TargetFoot_L:position:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0, 0, 0, 2, 0, 0, 0),
+"points": PackedFloat32Array(465.0722, 0, 0, 0.023809526, -8.612447, 413.39752, -0.016666668, 7.2063346, 0, 0, 361.72284, -0.016666668, 8.612448, 0, 0, 394.41498, -0.01666667, -5.44869, 0, 0, 418.67044, -0.016666666, -4.0425773, 0, 0, 440.81674, -0.023809522, -2.9001102, 0.023809534, 2.9001117, 453.47177, -0.016666671, -4.9214025, 0, 0, 457.69012, -0.016666662, -0.70305896, 0, 0, 465.0722, 0, 0, 0.023809526, -8.612447),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.2857144)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("TargetFoot_L:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0, 0, 0, 2, 0, 0, 0),
+"points": PackedFloat32Array(0.47096223, 0, 0, 0.023809526, 0, 0.47096223, -0.016666668, 0, 0, 0, 0.47096223, -0.016666668, 0, 0, 0, 0.47096223, -0.01666667, 0, 0, 0, 0.47096223, -0.016666666, 0, 0, 0, 0.47096223, -0.023809522, 0, 0.023809534, 0, 0.47096223, -0.016666671, 0, 0, 0, 0.47096223, -0.016666662, 0, 0, 0, 0.47096223, 0, 0, 0.023809526, 0),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.2857144)
+}
+tracks/6/type = "bezier"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("TargetArm_R:position:x")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"handle_modes": PackedInt32Array(2, 2, 2, 2, 2, 2, 2, 2, 2, 0),
+"points": PackedFloat32Array(37.965057, 0, 0, 0.023809526, 7.5578628, 30.582954, -0.023809526, -8.173039, 0.023809526, 8.173039, 86.476, -0.023809526, -15.027843, 0.023809528, 15.027844, 218.29918, -0.023809528, -11.424678, 0.023809522, 11.424675, 374.37784, -0.023809522, -6.415396, 0.023809522, 6.415396, 295.28394, -0.023809522, 5.7123337, 0.023809534, -5.7123365, 228.84508, -0.023809534, 17.84008, 0.023809513, -17.840065, 116.004395, -0.023809513, 18.71889, 0.023809534, -18.718904, 32.69214, -0.023809534, 13.885377, 0, 0, 37.965057, 0, 0, 0.023809526, 7.5578628),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144)
+}
+tracks/7/type = "bezier"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("TargetArm_R:position:y")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"handle_modes": PackedInt32Array(2, 2, 2, 2, 2, 2, 2, 2, 2, 0),
+"points": PackedFloat32Array(272.08307, 0, 0, 0.023809526, -2.9879913, 358.55908, -0.023809526, 2.372818, 0.023809526, -2.372818, 399.68793, -0.023809526, 12.918672, 0.023809528, -12.918673, 499.87357, -0.023809528, 14.324791, 0.023809522, -14.324787, 490.38226, -0.023809522, -0.9667028, 0.023809522, 0.9667028, 511.474, -0.023809522, 8.876089, 0.023809534, -8.876094, 391.25128, -0.023809534, -5.8002257, 0.023809513, 5.8002205, 397.57877, -0.023809513, 8.085154, 0.023809534, -8.08516, 391.25128, -0.023809534, 1.0545808, 0, 0, 272.08307, 0, 0, 0.023809526, -2.9879913),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144)
+}
+tracks/8/type = "bezier"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("TargetArm_R:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"handle_modes": PackedInt32Array(2, 2, 2, 2, 2, 2, 2, 2, 2, 0),
+"points": PackedFloat32Array(0, 0, 0, 0.023809526, 0, 0, -0.023809526, 0, 0.023809526, 0, 0, -0.023809526, 0, 0.023809528, 0, 0, -0.023809528, 0, 0.023809522, 0, 0, -0.023809522, 0, 0.023809522, 0, 0, -0.023809522, 0, 0.023809534, 0, 0, -0.023809534, 0, 0.023809513, 0, 0, -0.023809513, 0, 0.023809534, 0, 0, -0.023809534, 0, 0, 0, 0, 0, 0, 0.023809526, 0),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144)
+}
+tracks/9/type = "bezier"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("TargetArm_L:position:x")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"handle_modes": PackedInt32Array(2, 2, 2, 0, 0, 2, 2, 2, 2, 2),
+"points": PackedFloat32Array(153.96947, 0, 0, 0.023809526, -1.4061153, 103.34935, -0.023809526, 11.336797, 0.023809526, -11.336797, 17.927917, -0.023809526, 11.161031, 0.023809528, -11.161032, 11.600403, -0.01666667, 10.370092, 0, 0, -12.655001, -0.016666666, 4.0425673, 0, 0, 11.600422, -0.023809522, -11.24891, 0.023809534, 11.248916, 28.473785, -0.023809534, -4.921406, 0.023809513, 4.9214015, 70.657265, -0.023809513, 8.612449, 0, 0, 92.80356, -0.023809534, -3.691049, 0, 0, 183.49786, -0.023809534, -15.115719, 0, 0),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144)
+}
+tracks/10/type = "bezier"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("TargetArm_L:position:y")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"handle_modes": PackedInt32Array(2, 2, 2, 0, 0, 2, 2, 2, 2, 2),
+"points": PackedFloat32Array(352.23157, 0, 0, 0.023809526, -25.310055, 238.33633, -0.023809526, 8.260921, 0.023809526, -8.260921, 253.10052, -0.023809526, -1.3182322, 0.023809528, 1.3182323, 216.19003, -0.01666667, -4.0425777, 0, 0, 218.29921, -0.016666666, -0.35152945, 0, 0, 237.28174, -0.023809522, -1.3182319, 0.023809534, 1.3182325, 250.99136, -0.023809534, -0.26364657, 0.023809513, 0.26364633, 240.4455, -0.023809513, -1.0545833, 0, 0, 252.04593, -0.023809534, -1.9334056, 0, 0, 350.1224, -0.023809534, -16.34608, 0, 0),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144)
+}
+tracks/11/type = "bezier"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("TargetArm_L:rotation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"handle_modes": PackedInt32Array(2, 2, 2, 0, 0, 2, 2, 2, 2, 2),
+"points": PackedFloat32Array(0, 0, 0, 0.023809526, 0, 0, -0.023809526, 0, 0.023809526, 0, 0, -0.023809526, 0, 0.023809528, 0, 0, -0.01666667, 0, 0, 0, 0, -0.016666666, 0, 0, 0, 0, -0.023809522, 0, 0.023809534, 0, 0, -0.023809534, 0, 0.023809513, 0, 0, -0.023809513, 0, 0, 0, 0, -0.023809534, 0, 0, 0, 0, -0.023809534, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144)
+}
+tracks/12/type = "bezier"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Skeleton2D/Foundation/FootHight_R/FootMiddle_R/FootBottom_R:position:x")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0, 0),
+"points": PackedFloat32Array(-0.29412508, 0, 0, 0.016666668, 0, -0.29412508, -0.016666668, 0, 0.016666668, 0, -0.29412508, -0.25, 0, 0.25, 0, -0.29412508, 0, 0, 0.016666668, 0),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 1.2857144)
+}
+tracks/13/type = "bezier"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Skeleton2D/Foundation/FootHight_R/FootMiddle_R/FootBottom_R:position:y")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0, 0),
+"points": PackedFloat32Array(134.2985, 0, 0, 0.016666668, 0, 134.2985, -0.016666668, 0, 0.016666668, 0, 134.2985, -0.25, 0, 0.25, 0, 134.2985, 0, 0, 0.016666668, 0),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 1.2857144)
+}
+tracks/14/type = "bezier"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Skeleton2D/Foundation/FootHight_R/FootMiddle_R/FootBottom_R:rotation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"handle_modes": PackedInt32Array(2, 0, 0, 0),
+"points": PackedFloat32Array(0.24889772, 0, 0, 0.016666668, -0.032741234, 0.15200102, -0.016666668, 0.043544535, 0.016666668, -0.043544535, -0.27363664, -0.25, 0, 0.25, 0, 0.24889772, 0, 0, 0.016666668, -0.032741234),
+"times": PackedFloat32Array(0, 0.14285715, 0.2857143, 1.2857144)
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Skeleton2D/Foundation:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(135.344, 191.1), Vector2(135.344, 185.827), Vector2(135.344, 183.718), Vector2(135.344, 190.044), Vector2(135.344, 196.371), Vector2(135.344, 192.162), Vector2(135.344, 184.783), Vector2(135.344, 190.063), Vector2(135.344, 198.484)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Skeleton2D/Foundation:rotation")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0.14285715, 0.2857143, 0.42857146, 0.5714286, 0.71428573, 0.8571429, 1, 1.1428572, 1.2857144),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Skeleton2D/Foundation/BodyBottom/BodyHight/Head:position")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0, 0.71428573, 0.8571429),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-20.826752, -120.270645), Vector2(-20.826752, -120.270645), Vector2(-20.826752, -120.270645)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Skeleton2D/Foundation/BodyBottom/BodyHight/Head:rotation")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0, 0.71428573, 0.8571429),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.17703201, 0.25322652, 0.22047228]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Skeleton2D/Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R:position")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(14.241333, 14.360565)]
+}
+
+[sub_resource type="Animation" id="Animation_7dar5"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TargetFoot_R:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(215.13548, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TargetFoot_R:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(534.67487, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("TargetFoot_R:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("TargetFoot_L:position:x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1.0545878, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("TargetFoot_L:position:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(456.63553, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("TargetFoot_L:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.47096223, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/6/type = "bezier"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("TargetArm_R:position:x")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(153.96947, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/7/type = "bezier"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("TargetArm_R:position:y")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(255.2097, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/8/type = "bezier"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("TargetArm_R:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/9/type = "bezier"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("TargetArm_L:position:x")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(114.9498, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/10/type = "bezier"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("TargetArm_L:position:y")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(339.57654, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/11/type = "bezier"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("TargetArm_L:rotation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/12/type = "bezier"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Skeleton2D/Foundation/FootHight_R/FootMiddle_R/FootBottom_R:position:x")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-0.29412508, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/13/type = "bezier"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Skeleton2D/Foundation/FootHight_R/FootMiddle_R/FootBottom_R:position:y")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(134.2985, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/14/type = "bezier"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Skeleton2D/Foundation/FootHight_R/FootMiddle_R/FootBottom_R:rotation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-0.27363664, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Skeleton2D/Foundation:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(131.50386, 191.10013)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Skeleton2D/Foundation:rotation")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Skeleton2D/Foundation/BodyBottom/BodyHight/Head:position")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-20.826752, -120.270645)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Skeleton2D/Foundation/BodyBottom/BodyHight/Head:rotation")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.40028977]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Skeleton2D/Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R:position")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(11.069641, 11.191254)]
+}
+
+[sub_resource type="Animation" id="Animation_vkd1g"]
+resource_name = "HumanoidBaseAttackSword"
+step = 0.15
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vkd1g"]
+_data = {
+&"HumanoidBaseAttackSword": SubResource("Animation_vkd1g"),
+&"HumanoidWalkAnimation": SubResource("Animation_bngdi"),
+&"RESET": SubResource("Animation_7dar5")
+}
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bngdi"]
+radius = 64.26495
+height = 554.5709
+
+[node name="Humanoid" type="CharacterBody2D"]
+position = Vector2(556, 254)
+scale = Vector2(0.9482398, 0.9482398)
+
+[node name="View" type="Node2D" parent="."]
+
+[node name="PolygonBody" type="Polygon2D" parent="View"]
+z_index = 2
+position = Vector2(9.49127, -2.1091712)
+scale = Vector2(0.9, 1)
+texture = ExtResource("1_bngdi")
+skeleton = NodePath("../../Skeleton2D")
+polygon = PackedVector2Array(183.95273, 197.89697, 211.95276, 276.897, 154.95273, 291.897, 98.9527, 282.897, 41.952682, 262.89697, 72.9527, 189.89697, 55.020325, 118.71796, 49.56578, 74.172485, 69.076706, 42.13395, 97.076706, 37.13395, 110.076706, 21.133945, 164.07674, 41.13395, 194.07674, 66.133965)
+uv = PackedVector2Array(183.95273, 197.89697, 211.95276, 276.897, 154.95273, 291.897, 98.9527, 282.897, 41.952682, 262.89697, 72.9527, 189.89697, 55.020325, 118.71796, 49.56578, 74.172485, 69.076706, 42.13395, 97.076706, 37.13395, 110.076706, 21.133945, 164.07674, 41.13395, 194.07674, 66.133965)
+bones = ["Foundation", PackedFloat32Array(1, 1, 1, 1, 1, 1, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5), "Foundation/BodyBottom", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0.5, 0.5, 0.5, 0.5, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L/ArmBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.5, 0.5), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R/ArmBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Head", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L/ootBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R/FootBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)]
+
+[node name="PolygonArmL" type="Polygon2D" parent="View"]
+z_index = 3
+position = Vector2(-430, -17)
+texture = ExtResource("1_bngdi")
+skeleton = NodePath("../../Skeleton2D")
+polygon = PackedVector2Array(454.80792, 237.08273, 482.72272, 235.68698, 494.66678, 171.2921, 495.17853, 164.38318, 499.57028, 158.56398, 532.25354, 117.55939, 532.2627, 81.91044, 522.04553, 62.939873, 502.59824, 59.94798, 482.15363, 67.92637, 474.6739, 88.37099, 466.19684, 114.79939, 450.27045, 143.85231, 445.93573, 153.76021, 445.0181, 162.79373, 442.02783, 192.2596, 473.33777, 153.79517, 469.96597, 161.66266)
+uv = PackedVector2Array(454.80792, 237.08273, 482.72272, 235.68698, 494.66678, 171.2921, 495.17853, 164.38318, 499.57028, 158.56398, 532.25354, 117.55939, 532.2627, 81.91044, 522.04553, 62.939873, 502.59824, 59.94798, 482.15363, 67.92637, 474.6739, 88.37099, 466.19684, 114.79939, 450.27045, 143.85231, 445.93573, 153.76021, 445.0181, 162.79373, 442.02783, 192.2596, 473.33777, 153.79517, 469.96597, 161.66266)
+polygons = [PackedInt32Array(12, 16, 13), PackedInt32Array(14, 17, 13), PackedInt32Array(17, 2, 3), PackedInt32Array(16, 3, 4), PackedInt32Array(13, 17, 3, 16), PackedInt32Array(14, 15, 0, 1, 2, 17), PackedInt32Array(12, 16, 4, 5, 6, 7, 8, 9, 10, 11)]
+bones = ["Foundation", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L", PackedFloat32Array(0, 0, 0, 0.5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0.5, 0, 0, 1, 0.5), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L", PackedFloat32Array(1, 1, 1, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.5, 1, 1, 0.5, 1), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L/ArmBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R/ArmBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Head", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L/FootBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R/FootBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)]
+internal_vertex_count = 2
+
+[node name="PolygonArmR" type="Polygon2D" parent="View"]
+position = Vector2(-712, -15)
+texture = ExtResource("1_bngdi")
+skeleton = NodePath("../../Skeleton2D")
+polygon = PackedVector2Array(933.41156, 233.51915, 961.2879, 216.02435, 930.8756, 165.87634, 926.6884, 158.89764, 924.1296, 150.75581, 916.6642, 102.432495, 915.3042, 83.39317, 897.1715, 71.606926, 884.31555, 62.46654, 862.642, 73.92255, 863.2613, 100.55002, 865.3564, 132.38647, 876.68933, 161.85208, 882.88025, 176.57329, 886.28613, 183.38496, 891.3983, 190.85846, 906.3596, 166.03833, 908.36096, 170.57512)
+uv = PackedVector2Array(933.41156, 233.51915, 961.2879, 216.02435, 930.8756, 165.87634, 926.6884, 158.89764, 924.1296, 150.75581, 916.6642, 102.432495, 915.3042, 83.39317, 897.1715, 71.606926, 884.31555, 62.46654, 862.642, 73.92255, 863.2613, 100.55002, 865.3564, 132.38647, 876.68933, 161.85208, 882.88025, 176.57329, 886.28613, 183.38496, 891.3983, 190.85846, 906.3596, 166.03833, 908.36096, 170.57512)
+polygons = [PackedInt32Array(13, 16, 14), PackedInt32Array(15, 14, 17), PackedInt32Array(17, 2, 3), PackedInt32Array(16, 3, 4), PackedInt32Array(14, 17, 3, 16), PackedInt32Array(15, 0, 1, 2, 17), PackedInt32Array(12, 13, 16, 4, 5, 6, 7, 8, 9, 10, 11)]
+bones = ["Foundation", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L/ArmBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R", PackedFloat32Array(0, 0, 0, 0.5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0.5, 0, 1, 0.5), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R", PackedFloat32Array(1, 1, 1, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.5, 1, 0.5, 1), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R/ArmBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Head", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L/FootBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R/FootBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)]
+internal_vertex_count = 2
+
+[node name="PolygonFootL" type="Polygon2D" parent="View"]
+z_index = 1
+position = Vector2(-34.801342, -111.78608)
+rotation = -0.0019194589
+scale = Vector2(0.9281851, 0.9883609)
+texture = ExtResource("1_bngdi")
+skeleton = NodePath("../../Skeleton2D")
+polygon = PackedVector2Array(119.06943, 317.39795, 161.79666, 322.8525, 195.43307, 362.85254, 175.94952, 454.58508, 172.94427, 469.6114, 167.68506, 486.89163, 120.31683, 573.349, 117.999146, 582.30115, 119.00461, 589.6438, 142.29538, 613.6859, 145.45282, 627.7329, 97.64191, 629.7819, 62.125183, 603.8274, 66.22327, 576.5069, 79.2005, 534.16003, 97.06003, 470.65588, 103.89017, 461.34204, 107.61569, 449.54456, 109.38202, 355.25336, 143.53813, 462.88504, 141.43518, 475.8533, 92.721886, 584.5908)
+uv = PackedVector2Array(119.06943, 317.39795, 161.79666, 322.8525, 195.43307, 362.85254, 175.94952, 454.58508, 172.94427, 469.6114, 167.68506, 486.89163, 120.31683, 573.349, 117.999146, 582.30115, 119.00461, 589.6438, 142.29538, 613.6859, 145.45282, 627.7329, 97.64191, 629.7819, 62.125183, 603.8274, 66.22327, 576.5069, 79.2005, 534.16003, 97.06003, 470.65588, 103.89017, 461.34204, 107.61569, 449.54456, 109.38202, 355.25336, 143.53813, 462.88504, 141.43518, 475.8533, 92.721886, 584.5908)
+polygons = [PackedInt32Array(17, 19, 16), PackedInt32Array(15, 16, 20), PackedInt32Array(20, 4, 5), PackedInt32Array(19, 4, 3), PackedInt32Array(19, 4, 20, 16), PackedInt32Array(19, 3, 2, 1, 0, 18, 17), PackedInt32Array(13, 21, 12), PackedInt32Array(21, 7, 6), PackedInt32Array(21, 8, 7), PackedInt32Array(6, 5, 20, 15, 14, 13, 21), PackedInt32Array(12, 11, 10, 9, 8, 21)]
+bones = ["Foundation", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L/ArmBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R/ArmBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Head", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L", PackedFloat32Array(1, 1, 1, 1, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.5, 1, 1, 1, 0.5, 0), "Foundation/FootHight_L/FootMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0.5, 1, 1, 0.5, 0, 0, 0, 0, 0, 1, 1, 1, 0.5, 0, 0, 0.5, 1, 0.5), "Foundation/FootHight_L/FootMiddle_L/FootBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0.5, 1, 1, 1, 1, 1, 0.5, 0, 0, 0, 0, 0, 0, 0, 0.5), "Foundation/FootHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R/FootBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)]
+internal_vertex_count = 3
+
+[node name="PolygonFootR" type="Polygon2D" parent="View"]
+position = Vector2(-142.36905, -106.513145)
+rotation = -0.0015459502
+scale = Vector2(0.9254573, 0.97021616)
+texture = ExtResource("1_bngdi")
+skeleton = NodePath("../../Skeleton2D")
+polygon = PackedVector2Array(298.58936, 337.9374, 270.79068, 368.74133, 301.4759, 451.21005, 305.42722, 459.67715, 304.29828, 468.70874, 322.0063, 572.4241, 321.5846, 585.53796, 322.35175, 610.40814, 330.1396, 618.88214, 416.65552, 616.76166, 416.23138, 600.646, 387.39276, 591.3158, 374.19543, 582.608, 366.26105, 574.81683, 374.52274, 471.92242, 375.62625, 454.07565, 372.03833, 441.15897, 339.31894, 322.77295, 341.44876, 449.70026, 340.42242, 460.98975, 347.55182, 587.9507)
+uv = PackedVector2Array(298.58936, 337.9374, 270.79068, 368.74133, 301.4759, 451.21005, 305.42722, 459.67715, 304.29828, 468.70874, 322.0063, 572.4241, 321.5846, 585.53796, 322.35175, 610.40814, 330.1396, 618.88214, 416.65552, 616.76166, 416.23138, 600.646, 387.39276, 591.3158, 374.19543, 582.608, 366.26105, 574.81683, 374.52274, 471.92242, 375.62625, 454.07565, 372.03833, 441.15897, 339.31894, 322.77295, 341.44876, 449.70026, 340.42242, 460.98975, 347.55182, 587.9507)
+polygons = [PackedInt32Array(2, 18, 3), PackedInt32Array(4, 19, 3), PackedInt32Array(3, 18, 15, 19), PackedInt32Array(19, 14, 15), PackedInt32Array(18, 16, 15), PackedInt32Array(12, 20, 13), PackedInt32Array(20, 7, 6), PackedInt32Array(7, 8, 9, 10, 11, 12, 20), PackedInt32Array(6, 20, 13, 14, 19, 4, 5), PackedInt32Array(1, 2, 18, 16, 17, 0)]
+bones = ["Foundation", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L/ArmBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R/ArmBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Head", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L/FootBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R", PackedFloat32Array(1, 1, 1, 0.5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.5, 1, 1, 1, 0.5, 0), "Foundation/FootHight_R/FootMiddle_R", PackedFloat32Array(0, 0, 0, 0.5, 1, 1, 1, 0.5, 0, 0, 0, 0, 0.5, 1, 1, 0.5, 0, 0, 0.5, 1, 0.5), "Foundation/FootHight_R/FootMiddle_R/FootBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0.5, 1, 1, 1, 1, 1, 1, 0.5, 0, 0, 0, 0, 0, 0, 0.5)]
+internal_vertex_count = 3
+
+[node name="PolygonHead" type="Polygon2D" parent="View"]
+z_index = 4
+position = Vector2(-151.86034, -107.56773)
+scale = Vector2(0.9243977, 0.9243977)
+texture = ExtResource("1_bngdi")
+skeleton = NodePath("../../Skeleton2D")
+polygon = PackedVector2Array(273.0004, 77.99606, 263.9095, 106.17789, 273.9095, 130.72334, 276.63675, 149.81425, 283.0004, 166.1779, 309.36404, 179.81427, 331.18222, 174.35973, 356.63678, 157.08699, 357.54587, 103.45061, 341.18222, 65.26878, 301.18222, 58.905144, 293.96518, 147.92935, 290.60315, 156.33444, 317.4994, 158.85596, 314.97787, 166.84079)
+uv = PackedVector2Array(273.0004, 77.99606, 263.9095, 106.17789, 273.9095, 130.72334, 276.63675, 149.81425, 283.0004, 166.1779, 309.36404, 179.81427, 331.18222, 174.35973, 356.63678, 157.08699, 357.54587, 103.45061, 341.18222, 65.26878, 301.18222, 58.905144, 293.96518, 147.92935, 290.60315, 156.33444, 317.4994, 158.85596, 314.97787, 166.84079)
+polygons = [PackedInt32Array(3, 11, 12), PackedInt32Array(11, 2, 3), PackedInt32Array(11, 13, 14, 12), PackedInt32Array(13, 6, 14), PackedInt32Array(13, 7, 6), PackedInt32Array(6, 5, 4, 3, 12, 14), PackedInt32Array(1, 2, 11, 13, 7, 8, 9, 10, 0)]
+bones = ["Foundation", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight", PackedFloat32Array(0, 0, 0, 0.5, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1), "Foundation/BodyBottom/BodyHight/Body_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L/ArmBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R/ArmBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Head", PackedFloat32Array(1, 1, 0.5, 0.5, 0, 0, 0.5, 0.5, 1, 1, 1, 0.5, 0.5, 0.5, 0.5), "Foundation/FootHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L/ootBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R/FootBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)]
+internal_vertex_count = 4
+
+[node name="PolygonHandL" type="Polygon2D" parent="View"]
+z_index = 5
+position = Vector2(6.3275175, -994.4741)
+rotation = 0.00026805894
+texture = ExtResource("1_bngdi")
+skeleton = NodePath("../../Skeleton2D")
+polygon = PackedVector2Array(17.64476, 1207.4147, 48.137726, 1206.7137, 56.900078, 1220.3829, 60.40502, 1240.0106, 62.91778, 1255.01, 49.949497, 1268.3289, 29.816345, 1271.7542, 15.535141, 1262.4403, 8.705002, 1242.5708)
+uv = PackedVector2Array(18.886602, 1206.1729, 49.37957, 1205.4719, 58.141922, 1219.1411, 61.646866, 1238.7688, 64.15962, 1253.7682, 51.19134, 1267.087, 31.058187, 1270.5123, 16.776983, 1261.1985, 9.946845, 1241.329)
+bones = ["Foundation", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L/ArmBottom_L", PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1), "Foundation/BodyBottom/BodyHight/Body_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R/ArmBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Head", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L/FootBottom_L", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R/FootBottom_R", PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0)]
+
+[node name="PolygonHandR" type="Polygon2D" parent="View"]
+position = Vector2(-503.03723, -789.88446)
+rotation = -0.41374087
+texture = ExtResource("1_bngdi")
+skeleton = NodePath("../../Skeleton2D")
+polygon = PackedVector2Array(244.60164, 1207.3065, 245.28465, 1272.1927, 299.92575, 1272.8757, 298.55972, 1203.8914)
+uv = PackedVector2Array(241.59637, 1207.3065, 242.27939, 1272.1927, 296.9205, 1272.8757, 295.55447, 1203.8914)
+bones = ["Foundation", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom/BodyHight", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L/ArmBottom_L", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R", PackedFloat32Array(0, 0, 0, 0), "Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R/ArmBottom_R", PackedFloat32Array(1, 1, 1, 1), "Foundation/BodyBottom/BodyHight/Head", PackedFloat32Array(0, 0, 0, 0), "Foundation/FootHight_L", PackedFloat32Array(0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L", PackedFloat32Array(0, 0, 0, 0), "Foundation/FootHight_L/FootMiddle_L/FootBottom_L", PackedFloat32Array(0, 0, 0, 0), "Foundation/FootHight_R", PackedFloat32Array(0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R", PackedFloat32Array(0, 0, 0, 0), "Foundation/FootHight_R/FootMiddle_R/FootBottom_R", PackedFloat32Array(0, 0, 0, 0)]
+
+[node name="Skeleton2D" type="Skeleton2D" parent="."]
+rotation = -0.0026445088
+modification_stack = SubResource("SkeletonModificationStack2D_mg15w")
+
+[node name="Foundation" type="Bone2D" parent="Skeleton2D"]
+position = Vector2(131.50386, 191.10013)
+rest = Transform2D(1, 0, 0, 1, 136, 224)
+
+[node name="BodyBottom" type="Bone2D" parent="Skeleton2D/Foundation"]
+rest = Transform2D(1, 0, 0, 1, 0, 0)
+
+[node name="BodyHight" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom"]
+position = Vector2(5, -74)
+rest = Transform2D(1, 0, 0, 1, 5, -74)
+
+[node name="Body_L" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom/BodyHight"]
+position = Vector2(-1, -83)
+rest = Transform2D(1, 0, 0, 1, -1, -83)
+
+[node name="ArmHight_L" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom/BodyHight/Body_L"]
+position = Vector2(-65, 6)
+rest = Transform2D(1, 0, 0, 1, -65, 6)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArmMiddle_L" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L"]
+position = Vector2(-36, 75)
+rest = Transform2D(1, 0, 0, 1, -36, 75)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArmBottom_L" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom/BodyHight/Body_L/ArmHight_L/ArmMiddle_L"]
+position = Vector2(-1, 76)
+rotation = -0.4684621
+scale = Vector2(0.99999976, 0.99999976)
+rest = Transform2D(0.89226353, -0.4515145, 0.4515145, 0.89226353, -1, 76)
+
+[node name="Body_R" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom/BodyHight"]
+position = Vector2(13, -82)
+rest = Transform2D(1, 0, 0, 1, 13, -82)
+
+[node name="ArmHight_R" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom/BodyHight/Body_R"]
+position = Vector2(11.069641, 11.191254)
+rest = Transform2D(1, 0, 0, 1, 23, 11)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArmMiddle_R" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R"]
+position = Vector2(17.837196, 77.40461)
+rest = Transform2D(1, 0, 0, 1, 17.837196, 77.40461)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="ArmBottom_R" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom/BodyHight/Body_R/ArmHight_R/ArmMiddle_R"]
+position = Vector2(42.079327, 62.291004)
+rotation = 0.80947506
+rest = Transform2D(0.6898785, 0.7239251, -0.7239251, 0.6898785, 42.079327, 62.291004)
+
+[node name="Head" type="Bone2D" parent="Skeleton2D/Foundation/BodyBottom/BodyHight"]
+position = Vector2(-20.826752, -120.270645)
+rotation = 0.40028977
+scale = Vector2(0.9999996, 0.9999996)
+rest = Transform2D(0.9984282, 0.056038473, -0.056038473, 0.9984282, -20.826752, -120.270645)
+
+[node name="FootHight_L" type="Bone2D" parent="Skeleton2D/Foundation"]
+position = Vector2(-26, 10)
+rest = Transform2D(1, 0, 0, 1, -26, 10)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="FootMiddle_L" type="Bone2D" parent="Skeleton2D/Foundation/FootHight_L"]
+position = Vector2(-7, 122)
+rest = Transform2D(1, 0, 0, 1, -7, 122)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="FootBottom_L" type="Bone2D" parent="Skeleton2D/Foundation/FootHight_L/FootMiddle_L"]
+position = Vector2(-52.118816, 118.649124)
+rotation = -0.07210601
+scale = Vector2(0.9999997, 0.9999997)
+rest = Transform2D(0.99740124, -0.07204352, 0.07204352, 0.99740124, -52.118816, 118.649124)
+
+[node name="FootHight_R" type="Bone2D" parent="Skeleton2D/Foundation"]
+position = Vector2(16.525024, 9.318726)
+rotation = -0.023491684
+scale = Vector2(0.9999991, 0.9999991)
+rest = Transform2D(0.9997232, -0.023489503, 0.023489503, 0.9997232, 16.525024, 9.318726)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="FootMiddle_R" type="Bone2D" parent="Skeleton2D/Foundation/FootHight_R"]
+position = Vector2(20.600586, 106.73468)
+scale = Vector2(0.99999833, 0.99999833)
+rest = Transform2D(0.99999833, 1.7484525e-07, -1.7484525e-07, 0.99999833, 20.600586, 106.73468)
+metadata/_local_pose_override_enabled_ = true
+
+[node name="FootBottom_R" type="Bone2D" parent="Skeleton2D/Foundation/FootHight_R/FootMiddle_R"]
+position = Vector2(-0.29412508, 134.2985)
+rotation = -0.27363664
+rest = Transform2D(0.99898916, 0.04495161, -0.04495161, 0.99898916, -0.29412508, 134.2985)
+
+[node name="TargetFoot_L" type="Marker2D" parent="."]
+position = Vector2(1.0545878, 456.63553)
+rotation = 0.47096223
+gizmo_extents = 0.0
+
+[node name="TargetFoot_R" type="Marker2D" parent="."]
+position = Vector2(215.13548, 534.67487)
+
+[node name="TargetArm_L" type="Marker2D" parent="."]
+position = Vector2(114.9498, 339.57654)
+
+[node name="TargetArm_R" type="Marker2D" parent="."]
+position = Vector2(153.96947, 255.2097)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_vkd1g")
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+position = Vector2(128.65944, 234.118)
+rotation = -3.1395674
+shape = SubResource("CapsuleShape2D_bngdi")
